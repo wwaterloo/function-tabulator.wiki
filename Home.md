@@ -11,7 +11,7 @@ A console C++ application for Windows that calculates a piecewise function on th
 | [[1. Purpose]] | Document conventions, audience, scope, glossary, system overview, references |
 | [[2. Overall Description]] | Product perspective and functions, users, environment, assumptions |
 | [[3. Functional Requirements]] | Business (BR), user (UR) and functional (FR) requirements, system features, five key requirements in full |
-| [[4. Non-Functional Requirements]] | Domain rules (BRULE), quality attributes (QA), external interfaces (EI), system requirements (SR), constraints (CON), documentation (DOC) |
+| [[4. Non-Functional Requirements](https://github.com/wwaterloo/function-tabulator/wiki/4.-Non%E2%80%90Functional-Requirementsа)] | Domain rules (BRULE), quality attributes (QA), external interfaces (EI), system requirements (SR), constraints (CON), documentation (DOC) |
 | [[5. Traceability]] | Requirements traceability matrix, test cases, risks, Waterfall stages and issues |
 
 ## Project information
