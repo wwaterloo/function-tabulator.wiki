@@ -8,11 +8,11 @@ A console C++ application for Windows that calculates a piecewise function on th
 
 | Page | Contents |
 |---|---|
-| [[1. Purpose]] | Scope, definitions, system overview, references |
-| [[2. Overall Description]] | Product perspective, functions, users, assumptions |
-| [[3. Functional Requirements]] | Business (BR), user (UR) and functional (FR) requirements |
-| [4. Non-Functional Requirements](https://github.com/wwaterloo/function-tabulator/wiki/4.-Non%E2%80%90Functional-Requirements) | Domain rules (BRULE), quality attributes (QA), external interfaces (EI), system requirements (SR), constraints (CON) |
-| [[5. Traceability]] | Requirements traceability matrix mapped to the Waterfall milestones and issues |
+| [[1. Purpose]] | Document conventions, audience, scope, glossary, system overview, references |
+| [[2. Overall Description]] | Product perspective and functions, users, environment, assumptions |
+| [[3. Functional Requirements]] | Business (BR), user (UR) and functional (FR) requirements, system features, five key requirements in full |
+| [[4. Non-Functional Requirements]] | Domain rules (BRULE), quality attributes (QA), external interfaces (EI), system requirements (SR), constraints (CON), documentation (DOC) |
+| [[5. Traceability]] | Requirements traceability matrix, test cases, risks, Waterfall stages and issues |
 
 ## Project information
 
